@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Mappa del fascicolo</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Mappa concettuale del fascicolo (05/12/2026): tutte le combinazioni prima della grafica. Sorgente: fascicolo/mappa/index.html */
+:root { --ink:#10142a; --ink2:#3d4256; --ink3:#6c7187; --line:#d5d8e0; --soft:#f4f5f7; --night:#0b1238; --blue:#2450f5;
+  --pioggia:#d23f2c; --grandine:#7c1d4f; --vento:#0f8a7e; --fiume:#1f5fbf; --neve:#7d93ad; --fulmini:#d9a400; --temp:#c4233f; }
+* { box-sizing:border-box; }
+body { margin:0; background:#fff; color:var(--ink); font:15px/1.55 "IBM Plex Sans",system-ui,sans-serif; }
+main { max-width:1120px; margin:0 auto; padding:32px 16px 80px; }
+h1 { font-size:28px; line-height:1.15; margin:6px 0 8px; letter-spacing:-.01em; }
+h2 { font-size:20px; margin:0 0 6px; } h3 { font-size:15px; margin:0 0 6px; }
+.k { font:500 11px "IBM Plex Mono",monospace; letter-spacing:.12em; text-transform:uppercase; color:var(--blue); }
+.lead { color:var(--ink2); max-width:760px; margin:0 0 8px; }
+section { border-top:1.5px solid var(--ink); padding-top:14px; margin-top:40px; }
+section > p.lead { margin-bottom:18px; }
+.mono { font-family:"IBM Plex Mono",monospace; }
+.att { border-left:5px solid var(--night); background:var(--soft); padding:12px 16px; margin:18px 0; }
+.att b:first-child { display:block; font:600 11px "IBM Plex Mono",monospace; letter-spacing:.1em; text-transform:uppercase; margin-bottom:4px; }
+/* le 4 parti del fascicolo */
+.stack { display:grid; gap:8px; }
+.lay { display:grid; grid-template-columns:200px 1fr; gap:16px; padding:12px 14px; border:1px solid var(--line); }
+.lay h3 { margin:0; } .lay p { margin:0; color:var(--ink2); font-size:14px; } .lay .tag { font:500 11px "IBM Plex Mono",monospace; color:var(--ink3); display:block; margin-top:2px; }
+.lay.l1 { border-left:6px solid var(--night); } .lay.l2 { border-left:6px solid var(--pioggia); } .lay.l3 { border-left:6px solid var(--vento); } .lay.l4 { border-left:6px solid var(--fulmini); }
+/* variabili */
+.vars { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:12px; }
+.var { border:1px solid var(--line); padding:12px 14px; } .var h3 { display:flex; justify-content:space-between; } .var h3 span { font:500 11px "IBM Plex Mono",monospace; color:var(--ink3); }
+.var ul { margin:0; padding-left:18px; font-size:14px; color:var(--ink2); } .var p { margin:6px 0 0; font-size:13px; color:var(--ink3); }
+/* tabelle */
+.tw { overflow-x:auto; -webkit-overflow-scrolling:touch; }
+table { border-collapse:collapse; width:100%; font-size:13.5px; min-width:720px; }
+th { text-align:left; font:500 11px "IBM Plex Mono",monospace; letter-spacing:.06em; text-transform:uppercase; color:var(--ink3); padding:0 10px 6px 0; border-bottom:1.5px solid var(--ink); vertical-align:bottom; }
+td { padding:8px 10px 8px 0; border-bottom:1px solid var(--line); vertical-align:top; }
+td.c { text-align:center; } th.c { text-align:center; }
+.y { font-weight:600; } .n { color:#b8bcc8; } .p { color:var(--ink3); font-style:italic; }
+tr.grp td { background:var(--soft); font:600 11px "IBM Plex Mono",monospace; letter-spacing:.08em; text-transform:uppercase; padding:6px 8px; }
+/* schede fenomeno */
+.ev { display:grid; gap:16px; }
+.card { border:1px solid var(--line); border-top:5px solid var(--c); padding:14px 16px 16px; }
+.card header { display:flex; justify-content:space-between; gap:12px; align-items:baseline; flex-wrap:wrap; }
+.card header h3 { font-size:17px; margin:0; } .card header span { font:500 12px "IBM Plex Mono",monospace; color:var(--ink3); }
+.card .g { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:12px 22px; margin-top:10px; }
+.card .g div b { display:block; font:500 10.5px "IBM Plex Mono",monospace; letter-spacing:.08em; text-transform:uppercase; color:var(--ink3); margin-bottom:3px; }
+.card .g div p, .card .g div ul { margin:0; font-size:14px; } .card ul { padding-left:18px; }
+.sw { display:inline-block; width:12px; height:12px; vertical-align:-1px; margin-right:6px; background:var(--c); }
+/* esito: 4 blocchi */
+.blocchi { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:12px; }
+.bl { border:1px solid var(--line); padding:12px 14px; } .bl .num { font:600 11px "IBM Plex Mono",monospace; color:var(--blue); }
+.bl p { margin:4px 0 0; font-size:14px; color:var(--ink2); } .bl .fx { margin-top:8px; font:500 11px "IBM Plex Mono",monospace; color:var(--ink3); }
+/* flusso */
+.flow { display:flex; flex-wrap:wrap; gap:8px; align-items:center; font-size:14px; }
+.flow span { border:1px solid var(--ink); padding:6px 10px; } .flow i { font-style:normal; color:var(--ink3); }
+ol.steps { padding-left:20px; } ol.steps li { margin-bottom:6px; }
+.dec { counter-reset:d; list-style:none; padding:0; } .dec li { counter-increment:d; border:1px solid var(--line); padding:10px 14px 10px 44px; position:relative; margin-bottom:8px; }
+.dec li::before { content:counter(d); position:absolute; left:14px; top:10px; font:600 13px "IBM Plex Mono",monospace; color:var(--blue); }
+.dec li em { display:block; font-style:normal; color:var(--ink3); font-size:13px; margin-top:2px; }
+@media (max-width:640px) { .lay { grid-template-columns:1fr; gap:4px; } h1 { font-size:23px; } }
+</style></head>
+<body><main>
+<div class="k">Pioveva · progetto del fascicolo · 05/12/2026</div>
+<h1>Mappa del fascicolo: tutte le combinazioni, prima della grafica</h1>
+<p class="lead">Come si compone ogni fascicolo, per ogni prodotto, evento, bene colpito ed esito. Serve a decidere la struttura una volta sola; poi la grafica si applica a pezzi già definiti.</p>
+
+<div class="att"><b>Attenzione, questo leggilo</b>Il fascicolo non si disegna pagina per pagina e caso per caso. Si costruisce da <b>pezzi fissi</b> che si incastrano: un telaio uguale per tutti, un «kit» per ogni tipo di evento, moduli per il bene colpito, un modulo per la contestazione. Così 6 eventi × 8 beni × 3 prodotti × 3 esiti non diventano 400 fascicoli da progettare, ma circa 25 pezzi.</div>
+
+<section><div class="k">1</div><h2>Le quattro parti di ogni fascicolo</h2>
+<p class="lead">Ogni fascicolo, qualunque sia l'evento, è fatto di queste parti, sempre nello stesso ordine.</p>
+<div class="stack">
+  <div class="lay l1"><div><h3>Telaio</h3><span class="tag">uguale per tutti</span></div><p>Copertina · Esito · Il luogo · Quadro per il perito · Fonti, metodo, verifica. Cambiano solo i contenuti dentro i blocchi, non la forma.</p></div>
+  <div class="lay l2"><div><h3>Kit dell'evento</h3><span class="tag">uno per fenomeno</span></div><p>Le pagine che raccontano il fenomeno: grandine, nubifragio, vento, esondazione, neve, fulmini. Ogni kit ha la sua misura principale, il suo colore, i suoi strumenti, le sue fonti. Se ci sono due fenomeni (temporale con grandine e raffiche), il principale ha il kit completo e il secondo una pagina sola.</p></div>
+  <div class="lay l3"><div><h3>Moduli del bene</h3><span class="tag">secondo «cosa è stato colpito»</span></div><p>Catasto per casa e condominio, punto di parcheggio per l'auto, particella e satellite per il campo, soglie di sicurezza per il cantiere, e così via. Entrano in tutti i prodotti tranne la Sintesi.</p></div>
+  <div class="lay l4"><div><h3>Modulo della contestazione</h3><span class="tag">solo Analisi</span></div><p>Una sezione sul punto che la compagnia contesta (orario, luogo, forza, usura, data), la rarità dell'evento e il testo pronto per il reclamo.</p></div>
+</div></section>
+
+<section><div class="k">2</div><h2>Le variabili che decidono il fascicolo</h2>
+<p class="lead">Cinque scelte, di cui due le fa il cliente e tre le ricaviamo dai dati.</p>
+<div class="vars">
+  <div class="var"><h3>Prodotto <span>cliente</span></h3><ul><li>Sintesi meteo · 29 € · ½ credito</li><li>Fascicolo evento · 59 € · 1 credito</li><li>Analisi del punto contestato · 89 € · 2 crediti</li></ul><p>Decide la profondità. Urgente +12 € non cambia il contenuto.</p></div>
+  <div class="var"><h3>Bene colpito <span>cliente, facoltativo</span></h3><ul><li>Auto o moto · Casa o tetto · Condominio</li><li>Campo o coltura · Cantiere</li><li>Capannone o impianto · Più indirizzi · Altro</li></ul><p>Decide i moduli del bene. Se non lo indica: modulo «casa» di base.</p></div>
+  <div class="var"><h3>Fenomeno <span>dai dati</span></h3><ul><li>Grandine (con temporale)</li><li>Nubifragio (pioggia intensa)</li><li>Vento</li><li>Esondazione o alluvione</li><li>Neve</li><li>Fulmini</li></ul><p>Lo propone il motore, lo conferma l'operatore nel back office. Decide il kit.</p></div>
+  <div class="var"><h3>Esito <span>dai dati</span></h3><ul><li>Evento riscontrato sul punto</li><li>Evento debole o vicino</li><li>Nessun evento sul punto</li></ul><p>Decide il tono del blocco esito e se entrano dintorni e giorni vicini.</p></div>
+  <div class="var"><h3>Epoca dei dati <span>dalla data</span></h3><ul><li>Prima del 2010: rianalisi e stazioni</li><li>2010–2017: radar della pioggia</li><li>Dal 2018: radar in quota, grandine calcolata</li><li>Dal nostro archivio: grandine ufficiale, fulmini</li></ul><p>Decide quali strumenti si possono mostrare.</p></div>
+</div>
+<p class="lead" style="margin-top:14px">Il <b>ruolo</b> (assicurato, amministratore, perito, avvocato, carrozzeria) e il <b>periodo</b> (un giorno o più giorni, fascia oraria) non cambiano la struttura: cambiano una riga nel riepilogo e la finestra dei grafici.</p>
+</section>
+
+<section><div class="k">3</div><h2>Quali pagine in quale prodotto</h2>
+<p class="lead">La regola: i prodotti si distinguono per profondità dell'analisi. Le pagine sul bene entrano dal Fascicolo evento in su.</p>
+<div class="tw"><table>
+  <tr><th>Pagina</th><th>Parte</th><th class="c">Sintesi</th><th class="c">Fascicolo evento</th><th class="c">Analisi</th></tr>
+  <tr class="grp"><td colspan="5">Telaio</td></tr>
+  <tr><td>Copertina</td><td>telaio</td><td class="c y">●</td><td class="c y">●</td><td class="c y">●</td></tr>
+  <tr><td>Esito (4 blocchi)</td><td>telaio + kit</td><td class="c y">●</td><td class="c y">●</td><td class="c y">●</td></tr>
+  <tr><td>Il luogo: punto, quadrato radar, inquadramento</td><td>telaio</td><td class="c p">in breve, dentro l'esito</td><td class="c y">●</td><td class="c y">●</td></tr>
+  <tr><td>Quadro per il perito: fatto, fonte, pagina + formula da citare</td><td>telaio</td><td class="c n">—</td><td class="c y">●</td><td class="c y">●</td></tr>
+  <tr><td>Fonti, metodo, verifica</td><td>telaio</td><td class="c y">●</td><td class="c y">●</td><td class="c y">●</td></tr>
+  <tr class="grp"><td colspan="5">Kit dell'evento</td></tr>
+  <tr><td>Come è arrivato l'evento (percorso, mappa principale)</td><td>kit</td><td class="c n">—</td><td class="c y">●</td><td class="c y">●</td></tr>
+  <tr><td>L'evento sul territorio (area colpita, centri vicini)</td><td>kit</td><td class="c n">—</td><td class="c y">●</td><td class="c y">●</td></tr>
+  <tr><td>Sequenza nel tempo (mappe o grafici)</td><td>kit</td><td class="c n">—</td><td class="c y">●</td><td class="c y">●</td></tr>
+  <tr><td>Sul punto, misura per misura (tabella)</td><td>kit</td><td class="c n">—</td><td class="c y">●</td><td class="c y">●</td></tr>
+  <tr><td>Tre giorni e fonti a confronto</td><td>kit</td><td class="c n">—</td><td class="c y">●</td><td class="c y">●</td></tr>
+  <tr><td>Fenomeno secondario (una pagina)</td><td>kit</td><td class="c n">—</td><td class="c y">se c'è</td><td class="c y">se c'è</td></tr>
+  <tr class="grp"><td colspan="5">Moduli del bene</td></tr>
+  <tr><td>Da 1 a 3 pagine secondo il bene (sezione 6)</td><td>bene</td><td class="c n">—</td><td class="c y">●</td><td class="c y">●</td></tr>
+  <tr class="grp"><td colspan="5">Contestazione</td></tr>
+  <tr><td>Il punto contestato (sezione 7)</td><td>contestazione</td><td class="c n">—</td><td class="c n">—</td><td class="c y">●</td></tr>
+  <tr><td>Quanto è raro l'evento (tempo di ritorno, archivio)</td><td>contestazione</td><td class="c n">—</td><td class="c n">—</td><td class="c y">●</td></tr>
+  <tr><td>Testo pronto per il reclamo</td><td>contestazione</td><td class="c n">—</td><td class="c n">—</td><td class="c y">●</td></tr>
+  <tr class="grp"><td colspan="5">Totale indicativo</td></tr>
+  <tr><td>Pagine</td><td></td><td class="c mono">3</td><td class="c mono">9–11</td><td class="c mono">12–15</td></tr>
+</table></div></section>
+
+<section><div class="k">4</div><h2>La pagina dell'esito: forma fissa, strumenti che cambiano</h2>
+<p class="lead">L'esito ha sempre gli stessi 4 blocchi nello stesso posto. Il cliente impara a leggerlo una volta; cambiano solo gli strumenti dentro i blocchi 2 e 3.</p>
+<div class="blocchi">
+  <div class="bl"><span class="num">Blocco 1</span><h3>Verdetto</h3><p>Riquadro blu: stato (riscontrato, debole, nessuno), fenomeno in grande, la frase dell'esito ben leggibile, e i campi da modulo: data, indirizzo, picco, quadrato o stazione, fonti concordi.</p><div class="fx">fisso · cambiano i testi</div></div>
+  <div class="bl"><span class="num">Blocco 2</span><h3>Le misure al picco</h3><p>Una o due scale orizzontali con la soglia che conta, il valore sul punto e quello intorno.</p><div class="fx">dal kit dell'evento</div></div>
+  <div class="bl"><span class="num">Blocco 3</span><h3>L'andamento</h3><p>Il racconto nel tempo: avvicinamento e misura sul punto, oppure la curva del fenomeno con la soglia.</p><div class="fx">dal kit dell'evento</div></div>
+  <div class="bl"><span class="num">Blocco 4</span><h3>Fonti a confronto e numeri chiave</h3><p>Tabella delle fonti (conferma, concorda, in collegamento) e 3 numeri sull'estensione dell'evento.</p><div class="fx">fisso · righe dal kit</div></div>
+</div>
+<p class="lead" style="margin-top:14px">Esito «nessun evento»: blocco 2 mostra le misure sotto soglia, blocco 3 mostra i <b>giorni vicini</b> e i <b>dintorni</b> con maltempo (come già fa la verifica sul sito), blocco 4 le fonti consultate.</p>
+</section>
+
+<section><div class="k">5</div><h2>I kit, evento per evento</h2>
+<p class="lead">Per ogni fenomeno: cosa si misura, con che colore, quali strumenti nell'esito, quali pagine proprie, da quali fonti, da quando.</p>
+<div class="ev">
+
+<article class="card" style="--c:var(--grandine)"><header><h3><i class="sw"></i>Grandine e temporale</h3><span>kit pronto in prova · Azzano Decimo</span></header><div class="g">
+  <div><b>Misura principale</b><p>Intensità sul quadrato di 1 km (mm/h) e riflettività (dBZ); dal 2018 probabilità di grandine e dimensione stimata.</p></div>
+  <div><b>Esito · blocco 2</b><p>Scala intensità (soglia 100 mm/h) + scala riflettività (soglia 55 dBZ); dal 2018 terza scala: probabilità di grandine.</p></div>
+  <div><b>Esito · blocco 3</b><p>Distanza della cella dalla casa nel tempo + pioggia sul punto ogni 5 minuti.</p></div>
+  <div><b>Pagine proprie</b><ul><li>Il percorso del temporale</li><li>La strisciata sul territorio + centri vicini</li><li>Sequenza di 6 scansioni</li><li>Sul punto ogni 5 minuti</li></ul></div>
+  <div><b>Fonti</b><p>Radar nazionale DPC (pioggia, riflettività in quota, cime), rianalisi ERA5, stazioni regionali.</p></div>
+  <div><b>Epoca</b><p>2010–2017: grandine dedotta dalla riflettività. Dal 2018: probabilità calcolata da noi. Dal nostro archivio: dato ufficiale DPC.</p></div>
+</div></article>
+
+<article class="card" style="--c:var(--pioggia)"><header><h3><i class="sw"></i>Nubifragio (pioggia intensa)</h3><span>stesso motore radar · da comporre</span></header><div class="g">
+  <div><b>Misura principale</b><p>Pioggia caduta in 1, 3 e 24 ore sul punto (mm) e intensità massima (mm/h).</p></div>
+  <div><b>Esito · blocco 2</b><p>Scala della pioggia in 1 ora con le soglie (forte, nubifragio) + quanto è raro: tempo di ritorno in anni.</p></div>
+  <div><b>Esito · blocco 3</b><p>Pioggia ogni 5 minuti con la curva della pioggia accumulata.</p></div>
+  <div><b>Pagine proprie</b><ul><li>Mappa della pioggia accumulata con linee di uguale pioggia</li><li>Sequenza delle ore più intense</li><li>Rarità: confronto con gli anni passati</li><li>Sul punto ogni 5 minuti</li></ul></div>
+  <div><b>Fonti</b><p>Radar nazionale (pioggia, pioggia corretta con i pluviometri dal 2018), pluviometri regionali, ERA5, climatologia per la rarità.</p></div>
+  <div><b>Epoca</b><p>Dal 2010 radar; prima solo pluviometri e rianalisi.</p></div>
+</div></article>
+
+<article class="card" style="--c:var(--vento)"><header><h3><i class="sw"></i>Vento</h3><span>motore nuovo · stazioni + modello</span></header><div class="g">
+  <div><b>Misura principale</b><p>Raffica massima (km/h) alle stazioni vicine e stimata sul punto; direzione.</p></div>
+  <div><b>Esito · blocco 2</b><p>Scala delle raffiche con le soglie (Beaufort e, se il cliente la indica, la soglia della sua polizza); valore della stazione più vicina e di quella più forte.</p></div>
+  <div><b>Esito · blocco 3</b><p>Raffiche ora per ora alle 3 stazioni più vicine, con distanza e quota.</p></div>
+  <div><b>Pagine proprie</b><ul><li>Mappa delle raffiche massime (stazioni + campo del modello)</li><li>Stazioni ora per ora e direzione</li><li>Se c'è un temporale: la cella dal radar (raffiche di caduta)</li></ul></div>
+  <div><b>Fonti</b><p>Reti regionali (ARPA), modello ItaliaMeteo ICON-2I, ERA5, radar se temporale.</p></div>
+  <div><b>Epoca</b><p>Stazioni: dipende dalla regione (Lombardia dal 1989). ERA5 dal 1940.</p></div>
+</div></article>
+
+<article class="card" style="--c:var(--fiume)"><header><h3><i class="sw"></i>Esondazione e alluvione</h3><span>motore nuovo · bacino + fiumi + satellite</span></header><div class="g">
+  <div><b>Misura principale</b><p>Pioggia sul bacino in 24 e 72 ore (mm), livello del fiume rispetto alle soglie di guardia, area allagata.</p></div>
+  <div><b>Esito · blocco 2</b><p>Scala della pioggia sul bacino + livello massimo dell'idrometro più vicino con le soglie.</p></div>
+  <div><b>Esito · blocco 3</b><p>Curva del fiume nel tempo con la pioggia cumulata sotto.</p></div>
+  <div><b>Pagine proprie</b><ul><li>Mappa della pioggia sul bacino (72 ore)</li><li>Livelli dei fiumi</li><li>Area allagata da satellite</li><li>Zone a rischio del piano di gestione alluvioni</li><li>Allerte del giorno</li></ul></div>
+  <div><b>Fonti</b><p>Radar, idrometri regionali, Copernicus EMS e GFM, ISPRA (pericolosità idraulica), allerte della Protezione Civile.</p></div>
+  <div><b>Epoca</b><p>Satellite dal 2015; idrometri secondo la regione.</p></div>
+</div></article>
+
+<article class="card" style="--c:var(--neve)"><header><h3><i class="sw"></i>Neve</h3><span>motore nuovo · rianalisi + stazioni</span></header><div class="g">
+  <div><b>Misura principale</b><p>Neve fresca e neve al suolo (cm), carico stimato sul tetto (kg/m²).</p></div>
+  <div><b>Esito · blocco 2</b><p>Scala del carico stimato con il carico di riferimento delle norme tecniche per comune e quota.</p></div>
+  <div><b>Esito · blocco 3</b><p>Accumulo giorno per giorno con la temperatura.</p></div>
+  <div><b>Pagine proprie</b><ul><li>Mappa della neve fresca</li><li>Accumulo e fusione nei giorni</li><li>Quota della neve e temperatura</li></ul></div>
+  <div><b>Fonti</b><p>ERA5-Land, stazioni nivometriche regionali, terreno a 10 m per la quota.</p></div>
+  <div><b>Epoca</b><p>ERA5-Land dal 1950.</p></div>
+</div></article>
+
+<article class="card" style="--c:var(--fulmini)"><header><h3><i class="sw"></i>Fulmini</h3><span>serve una fonte · DPC dal nostro archivio o fornitore</span></header><div class="g">
+  <div><b>Misura principale</b><p>Fulmine più vicino (distanza, ora), numero di fulmini entro 1 e 5 km.</p></div>
+  <div><b>Esito · blocco 2</b><p>Scala della distanza del fulmine più vicino (500 m, 1 km, 5 km).</p></div>
+  <div><b>Esito · blocco 3</b><p>Distanza dei fulmini dalla casa nel tempo: stessa grammatica della cella temporalesca.</p></div>
+  <div><b>Pagine proprie</b><ul><li>Mappa dei fulmini con i cerchi di distanza</li><li>Elenco dei fulmini entro 1 km</li></ul></div>
+  <div><b>Fonti</b><p>Fulmini DPC dal nostro archivio (da quando lo accendiamo); prima, fornitore a pagamento (Météorage). Mai Blitzortung.</p></div>
+  <div><b>Epoca</b><p>Dipende dal contratto con il fornitore.</p></div>
+</div></article>
+</div>
+<div class="att"><b>Regola dei colori</b>Ogni misura ha il suo colore in tutto il fascicolo: pioggia nei toni caldi, grandine prugna, vento verde-acqua, fiumi blu, neve grigio-azzurro, fulmini giallo, temperatura rosso. Il blu notte resta solo del marchio e del verdetto.</div>
+</section>
+
+<section><div class="k">6</div><h2>I moduli del bene</h2>
+<p class="lead">Si aggiungono al kit, dal Fascicolo evento in su. Ripresi da «Cosa è stato colpito» del sito.</p>
+<div class="tw"><table>
+  <tr><th>Bene</th><th>Moduli aggiunti</th><th>Pagine</th><th>Note</th></tr>
+  <tr><td>Auto o moto</td><td>Punto di parcheggio con l'ora; fascia oraria in evidenza; secondo indirizzo (casa e lavoro)</td><td class="mono">1–2</td><td>Con più auto della stessa grandinata: «lotto» per carrozzerie</td></tr>
+  <tr><td>Casa o tetto</td><td>Catasto con l'immobile, foglio e particella; area colpita intorno; vento sull'edificio</td><td class="mono">1–2</td><td>È il modulo di base se il cliente non indica nulla</td></tr>
+  <tr><td>Condominio</td><td>Catasto con lo stabile; area colpita e comuni coinvolti (pluralità); riepilogo per l'amministratore</td><td class="mono">2</td><td></td></tr>
+  <tr><td>Campo o coltura</td><td>Particella; satellite prima e dopo; pioggia su più giorni; atti di calamità per l'agricoltura</td><td class="mono">2–3</td><td></td></tr>
+  <tr><td>Cantiere</td><td>Vento ora per ora con le soglie di sicurezza; pioggia cumulata; giorni di fermo giustificati</td><td class="mono">2</td><td>Spesso più giorni: il periodo si allarga</td></tr>
+  <tr><td>Capannone o impianto</td><td>Grandine con dimensione stimata; raffiche e fulmini in zona; cronologia completa</td><td class="mono">1–2</td><td></td></tr>
+  <tr><td>Più indirizzi o un'area</td><td>Mappa dell'area; esito indirizzo per indirizzo</td><td class="mono">1 + elenco</td><td>Per i professionisti</td></tr>
+  <tr><td>Altro</td><td>Raffiche e grandine sul punto, ora per ora</td><td class="mono">1</td><td></td></tr>
+</table></div></section>
+
+<section><div class="k">7</div><h2>L'Analisi: un modulo per ogni contestazione</h2>
+<p class="lead">Il cliente indica cosa contesta la compagnia; il modulo risponde a quella obiezione, con il dato più forte.</p>
+<div class="tw"><table>
+  <tr><th>La compagnia dice</th><th>Cosa mostra il modulo</th><th>Strumento principale</th></tr>
+  <tr><td>«L'evento è stato a un'altra ora»</td><td>La finestra esatta dell'evento sul punto, minuto per minuto, e quando è finito</td><td>Linea del tempo con le scansioni</td></tr>
+  <tr><td>«Non è successo lì»</td><td>Distanza della cella o del fenomeno dall'immobile, quadrati confinanti, stazioni vicine</td><td>Bersaglio con i cerchi di distanza</td></tr>
+  <tr><td>«Non era abbastanza forte»</td><td>Il valore misurato contro la soglia indicata in polizza</td><td>Scala con la soglia della polizza</td></tr>
+  <tr><td>«È usura, non l'evento»</td><td>L'evento intenso in quel giorno e la pioggia normale nei mesi prima</td><td>Calendario della pioggia e confronto</td></tr>
+  <tr><td>«Il danno è di un altro giorno»</td><td>Tutti gli episodi nel periodo, con giorno e ora</td><td>Tabella degli episodi</td></tr>
+</table></div>
+<p class="lead" style="margin-top:12px">In più, per tutte: <b>quanto è raro</b> l'evento (tempo di ritorno, dal nostro archivio e dalla climatologia) e il <b>testo pronto per il reclamo</b>.</p>
+</section>
+
+<section><div class="k">8</div><h2>Come nasce un fascicolo</h2>
+<div class="flow"><span>Ordine: prodotto, luogo, giorno, bene</span><i>→</i><span>Il motore legge i dati e propone fenomeno ed esito</span><i>→</i><span>Si sceglie la «ricetta»: telaio + kit + moduli</span><i>→</i><span>Controllo dell'operatore nel back office</span><i>→</i><span>PDF, codice di verifica, invio</span></div>
+<ol class="steps" style="margin-top:14px">
+  <li><b>Ricetta</b>: ogni fascicolo è un elenco di blocchi scritto dal motore (es. «telaio + kit grandine + modulo casa»). Le ricette si modificano dal back office, senza toccare il codice.</li>
+  <li><b>Fenomeno principale</b>: quello che supera di più la sua soglia; il danno dichiarato dal cliente aiuta a scegliere. Un secondo fenomeno oltre soglia entra con una pagina.</li>
+  <li><b>Epoca dei dati</b>: se uno strumento non esiste per quell'anno, il blocco usa la versione precedente (per esempio grandine dalla riflettività invece della probabilità).</li>
+  <li><b>Controllo automatico</b>: niente testo fuori pagina o sotto il piede; ogni numero ha la sua fonte; nessuna pagina vuota.</li>
+</ol></section>
+
+<section><div class="k">9</div><h2>Decisioni da prendere insieme</h2>
+<ol class="dec">
+  <li>Il fenomeno lo sceglie il motore con conferma dell'operatore, o chiediamo al cliente «che danno hai avuto» nell'ordine?<em>Proposta: lo chiediamo (grandine, acqua, vento, neve, fulmine, non so) insieme a «cosa è stato colpito», dopo il pagamento.</em></li>
+  <li>Nell'Analisi, il cliente sceglie il punto contestato da un elenco o carica la lettera di rifiuto?<em>Proposta: elenco dei 5 casi + lettera facoltativa.</em></li>
+  <li>La Sintesi ha una mappa piccola o nessuna mappa?<em>Proposta: nessuna mappa, solo l'esito con i 4 blocchi: resta chiaro il salto verso il Fascicolo evento.</em></li>
+  <li>Fulmini al lancio: aspettiamo il nostro archivio DPC o paghiamo un fornitore per gli anni passati?<em>Proposta: al lancio solo dal nostro archivio; il fornitore quando arrivano richieste vere.</em></li>
+  <li>La soglia della polizza (vento, grandine) la chiediamo nell'ordine?<em>Proposta: solo nell'Analisi, campo facoltativo.</em></li>
+</ol></section>
+
+<section><div class="k">10</div><h2>Ordine di lavoro proposto</h2>
+<ol class="steps">
+  <li>Approvare questa mappa (le decisioni del punto 9).</li>
+  <li>Disegnare i pezzi del telaio una volta sola: copertina, esito con blocco 1 nel riquadro blu, luogo, perito, fonti.</li>
+  <li>Finire il kit grandine e temporale (è il più avanti) e usarlo come modello.</li>
+  <li>Kit nubifragio (stesso motore radar), poi vento, esondazione, neve, fulmini: ognuno provato su un evento vero.</li>
+  <li>Moduli del bene, partendo da casa, auto e condominio.</li>
+  <li>Modulo della contestazione per l'Analisi.</li>
+  <li>Sintesi e Analisi composte con gli stessi pezzi; 10 casi di prova veri.</li>
+</ol></section>
+</main></body></html>
