@@ -1,0 +1,156 @@
+<!doctype html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow">
+<title>Modello di business Pioveva</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: documento interno di decisione, letto dal fondatore
+   IDEA la scala dei clienti: ogni gradino è un tipo di cliente che vale di più all'anno
+   PICTURE quattro gradini che salgono, altezza = quanto ci resta all'anno per cliente
+   COLOUR bianco, inchiostro blu notte #0b1238, blu Pioveva #2450f5, azzurro grandine #0b93ad
+   TYPE Plus Jakarta Sans per tutto
+   LAYOUT titolo e conclusione in alto, scala a tutta larghezza sotto; sul telefono gradini in colonna */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1020);--ink:light-dark(#0b1238,#e8ecff);--ink2:light-dark(#475070,#aab3d6);--ink3:light-dark(#7a83a3,#7c86ad);--line:light-dark(#e6e9f2,#1f2846);--soft:light-dark(#f4f6fc,#121a33);--blue:light-dark(#2450f5,#6f8dff);--blue2:light-dark(#e8eeff,#1a2550);--ice:light-dark(#0b93ad,#5fd6ea);--ok:light-dark(#138a52,#4ade80);--warn:light-dark(#a15c00,#fbbf4a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip;margin:0}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1180px;margin:0 auto}
+h1{font-size:clamp(32px,4.4vw,48px);line-height:1.05;letter-spacing:-.03em;margin:0 0 14px;font-weight:700}
+h2{font-size:24px;line-height:1.15;letter-spacing:-.02em;margin:0 0 6px}
+p{margin:0}
+.lead{font-size:18px;color:var(--ink2);max-width:760px}
+.note{font-size:13px;color:var(--ink3);margin-top:10px}
+.sec-p{color:var(--ink2);margin-bottom:22px;max-width:720px}
+.stairs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;align-items:stretch;margin-top:32px}
+.step{display:flex;flex-direction:column;gap:10px;height:100%;justify-content:flex-end}
+.step>div:last-child{min-height:118px}
+.col{border-radius:16px 16px 6px 6px;background:var(--blue);color:#fff;padding:14px;display:flex;flex-direction:column;justify-content:flex-end;min-height:64px}
+.col b{font-size:clamp(22px,2.4vw,30px);letter-spacing:-.03em;line-height:1;white-space:nowrap}
+.col span{font-size:12.5px;opacity:.85;margin-top:4px}
+.step.s0 .col{background:var(--blue2);color:var(--ink)}
+.step.s4 .col{background:var(--ink);color:light-dark(#fff,#0b1238)}
+.step h3{font-size:16px;margin:0;letter-spacing:-.01em}
+.step ul{list-style:none;margin:0;padding:0;font-size:13.5px;color:var(--ink2);display:grid;gap:3px}
+.step ul b{color:var(--ink);font-weight:600}
+.arrow{font-size:13px;color:var(--blue);font-weight:600}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+.card{border:1px solid var(--line);border-radius:18px;padding:22px}
+.flow{display:grid;gap:8px;margin-top:14px}
+.fr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:center;padding:10px 14px;border-radius:12px;background:var(--soft)}
+.fr span{font-size:13px;color:var(--ink3)} .fr b{font-size:14.5px}
+.fr em{font-style:normal;font-size:13px;font-weight:600;color:var(--blue);white-space:nowrap}
+.down{font-size:12px;color:var(--ink3);padding-left:14px}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:14.5px}
+th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line)}
+th{font-weight:600;font-size:13px;color:var(--ink3)}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.bar{height:8px;border-radius:99px;background:var(--blue);display:block}
+.list{display:grid;gap:10px;margin:14px 0 0;padding:0;list-style:none}
+.list li{display:grid;grid-template-columns:22px minmax(0,1fr);gap:10px;font-size:15px}
+.list li::before{content:"";width:18px;height:18px;margin-top:3px;border-radius:50%;background:var(--ok)}
+.list.risk li::before{background:var(--warn)}
+.list.todo li::before{background:var(--blue)}
+.list b{font-weight:600}
+.tag{display:inline-block;font-size:12px;font-weight:600;padding:3px 10px;border-radius:99px;background:var(--blue2);color:var(--blue);margin-bottom:16px}
+@media(max-width:860px){.step>div:last-child{min-height:0}.stairs{grid-template-columns:minmax(0,1fr);align-items:stretch}.step{display:grid;grid-template-columns:120px minmax(0,1fr);gap:14px;align-items:start}.col{height:auto!important;min-height:84px;border-radius:14px}.grid2{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:13px}th,td{padding:8px 4px}.step{grid-template-columns:96px minmax(0,1fr)}}
+</style>
+</head><body>
+
+<div class="band"><div class="wrap">
+  <span class="tag">Interno · per decidere · 30 novembre 2026</span>
+  <h1>Privati per farci conoscere, professionisti per l'incasso di ogni mese, compagnie per i contratti grandi.</h1>
+  <p class="lead">Ogni gradino in più della scala vale molto di più all'anno. Il sito deve portare la gente un gradino più su, senza forzare: verifica gratis, primo fascicolo gratis, poi piano annuale.</p>
+
+  <div class="stairs" id="stairs"></div>
+  <p class="note">Quanto resta a Pioveva in un anno per un cliente tipo, dopo Paddle (5% + 0,46 €) e tasse (~32%). Stime con clienti d'esempio, da verificare con i primi dati veri.</p>
+</div></div>
+
+<div class="band" style="background:var(--soft)"><div class="wrap grid2">
+  <div class="card" style="background:var(--bg)">
+    <h2>Come si sale di gradino</h2>
+    <p class="sec-p" style="margin:0">Ogni passo costa poco al cliente e chiede una sola scelta.</p>
+    <div class="flow">
+      <div class="fr"><div><b>Verifica gratuita</b><br><span>sì o no: c'era l'evento? Lascia l'email</span></div><em>0 €</em></div>
+      <div class="down">↓ compra</div>
+      <div class="fr"><div><b>Sintesi meteo</b><br><span>cosa risulta quel giorno</span></div><em>29 €</em></div>
+      <div class="down">↓ entro 30 giorni paga solo la differenza</div>
+      <div class="fr"><div><b>Fascicolo evento</b><br><span>la prova per la pratica · il più scelto</span></div><em>+30 €</em></div>
+      <div class="down">↓ se la compagnia contesta</div>
+      <div class="fr"><div><b>Analisi del punto contestato</b><br><span>àncora del prezzo · urgente +12 € al pagamento</span></div><em>89 €</em></div>
+    </div>
+  </div>
+  <div class="card" style="background:var(--bg)">
+    <h2>Per i professionisti</h2>
+    <p class="sec-p" style="margin:0">Il sito spinge verso Pro e verso l'annuale.</p>
+    <div class="flow">
+      <div class="fr"><div><b>Account con partita IVA</b><br><span>il primo fascicolo è gratis</span></div><em>0 €</em></div>
+      <div class="down">↓ arriva la grandinata</div>
+      <div class="fr"><div><b>A consumo</b><br><span>da 5 a 40 crediti, valgono 24 mesi</span></div><em>27 → 19 €</em></div>
+      <div class="down">↓ «Ne usi di più? Con Studio un credito costa 14 €»</div>
+      <div class="fr"><div><b>Pro · Studio</b><br><span>crediti ogni mese, avvisi, file Excel</span></div><em>16 / 14 €</em></div>
+      <div class="down">↓ 2 mesi gratis</div>
+      <div class="fr"><div><b>Annuale</b><br><span>incasso subito, niente disdette in autunno</span></div><em>13,33 / 11,67 €</em></div>
+    </div>
+  </div>
+</div></div>
+
+<div class="band"><div class="wrap">
+  <h2>Quanto resta per credito</h2>
+  <p class="sec-p">Anche il prezzo più basso regge: con 10 minuti di controllo per fascicolo, Studio rende circa 50 € l'ora dopo le tasse. La Sintesi a mezzo credito regge solo se è automatica.</p>
+  <div class="scroll"><table id="tab"><thead><tr><th>Come viene pagato</th><th class="n">Prezzo + IVA</th><th class="n">Ci resta</th><th style="width:40%"></th></tr></thead><tbody></tbody></table></div>
+</div></div>
+
+<div class="band" style="background:var(--soft)"><div class="wrap grid2">
+  <div>
+    <h2>Deciso il 30/11</h2>
+    <ul class="list">
+      <li><span><b>Analisi = 2 crediti</b>, Sintesi ½, Fascicolo evento 1. Niente più «+30 €».</span></li>
+      <li><span><b>Pro 80 €, Studio 280 € al mese</b>: crediti in più allo stesso prezzo (16 e 14 €).</span></li>
+      <li><span><b>Annuale con 2 mesi gratis</b>: Pro 800 €, Studio 2.800 €.</span></li>
+      <li><span><b>Studio</b>: coda prioritaria entro 24 ore, non urgente incluso.</span></li>
+      <li><span><b>Primo fascicolo gratis</b> con partita IVA.</span></li>
+      <li><span><b>Verifica in blocco</b> per compagnie: 3 € a indirizzo, fascicoli a 14 €.</span></li>
+      <li><span><b>A consumo fino a 40 crediti</b>, oltre si consiglia Studio.</span></li>
+      <li><span><b>Crediti validi 24 mesi</b> (Catnat in Francia: 3 anni).</span></li>
+      <li><span><b>Ogni fascicolo copre il giorno indicato, più il giorno prima e quello dopo</b>, come Météo-France e Catnat.</span></li>
+      <li><span><b>Secondo indirizzo, stesso evento: 39 €</b> (il primo 59 €).</span></li>
+      <li><span><b>Codici sconto gestiti da noi</b> nel back office: a Paddle arriva il prezzo già scontato.</span></li>
+      <li><span><b>«Conserva la fattura»</b>: molte polizze rimborsano le spese per documentare il sinistro.</span></li>
+    </ul>
+  </div>
+  <div>
+    <h2>Da tenere d'occhio</h2>
+    <ul class="list risk">
+      <li><span><b>Stagionalità</b>: la grandine è maggio–settembre. L'annuale serve a questo.</span></li>
+      <li><span><b>Tempo di controllo</b>: misurare i minuti veri per fascicolo dai primi ordini.</span></li>
+      <li><span><b>Prezzi dei professionisti non ancora provati</b>: si cambiano dopo i primi clienti.</span></li>
+    </ul>
+    <h2 style="margin-top:28px">Da fare</h2>
+    <ul class="list todo">
+      <li><span>Pagina Prezzi privati: passaggio Sintesi → Fascicolo pagando la differenza.</span></li>
+      <li><span>Area clienti vera: crediti, annuale e primo fascicolo gratis su Paddle.</span></li>
+      <li><span>Foto vera per la pagina Cantieri.</span></li>
+    </ul>
+  </div>
+</div></div>
+
+<script>
+{
+const net=p=>(0.95*p-0.46)*0.68;
+const fmt=v=>Math.round(v).toLocaleString('it-IT')+' €';
+const S=[
+ {t:'Privato',v:net(48.36),u:'una volta',w:['<b>Fascicolo evento</b> 59 €','arriva da Google dopo la grandine','porta volume e fiducia']},
+ {t:'Professionista a consumo',v:net(460),u:'all\'anno',w:['<b>20 crediti</b> a 23 €','carrozzeria nei mesi di grandine','compra quando serve']},
+ {t:'Pro annuale',v:net(800),u:'all\'anno',w:['<b>60 crediti</b> a 13,33 €','perito, piccolo studio','incasso subito']},
+ {t:'Studio annuale',v:net(2800),u:'all\'anno',w:['<b>240 crediti</b> a 11,67 €','amministratore, grande carrozzeria','utenti illimitati']},
+ {t:'Compagnia, in blocco',v:net(4400),u:'a contratto',w:['<b>1.000 indirizzi</b> a 3 € + 100 fascicoli','compagnia, rete di periti','il contratto che pesa di più']}];
+const max=Math.max(...S.map(s=>s.v));
+document.getElementById('stairs').innerHTML=S.map((s,i)=>`<div class="step s${i}"><div class="col" style="height:${Math.round(80+Math.sqrt(s.v/max)*240)}px"><b>${fmt(s.v)}</b><span>${s.u}</span></div><div><h3>${s.t}</h3><ul>${s.w.map(x=>`<li>${x}</li>`).join('')}</ul></div></div>`).join('');
+const T=[['A consumo, 5 crediti',27],['A consumo, 40 crediti',19],['Pro',16],['Studio',14],['Pro annuale',13.33],['Studio annuale',11.67]];
+const m=net(48.36);
+document.querySelector('#tab tbody').innerHTML=[['Fascicolo evento da solo (59 € IVA incl.)',48.36],...T].map(([n,p])=>`<tr><td>${n}</td><td class="n">${p.toLocaleString('it-IT',{maximumFractionDigits:2})} €</td><td class="n"><b>${net(p).toLocaleString('it-IT',{maximumFractionDigits:1})} €</b></td><td><span class="bar" style="width:${Math.round(net(p)/m*100)}%"></span></td></tr>`).join('');
+}
+</script>
+</body></html>
