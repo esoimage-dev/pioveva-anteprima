@@ -86,6 +86,16 @@
 <priority>0.7</priority>
 </url>
 <url>
+<loc>https://fr.pioveva.it/sinistre-tempete-grele</loc>
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://fr.pioveva.it/refus-assureur-mediation</loc>
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
 <loc>https://fr.pioveva.it/note-legali</loc>
 <changefreq>monthly</changefreq>
 <priority>0.2</priority>
