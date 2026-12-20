@@ -91,6 +91,16 @@
 <priority>0.7</priority>
 </url>
 <url>
+<loc>https://fr.pioveva.it/tempete-ciaran</loc>
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://fr.pioveva.it/tempete-domingos</loc>
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
 <loc>https://fr.pioveva.it/refus-assureur-mediation</loc>
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
