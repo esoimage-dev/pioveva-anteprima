@@ -1,0 +1,36 @@
+# Pioveva
+
+> Pioveva ricostruisce cosa ha fatto il tempo su un indirizzo, in un giorno e a un'ora precisi, in Italia. Il fascicolo che ne esce si allega alla pratica di sinistro: grandine, vento, nubifragio, esondazione, neve, fulmini.
+
+Il controllo sull'indirizzo è gratuito e senza registrazione. Il fascicolo arriva in PDF via email entro 2 giorni lavorativi; ogni valore riporta la sua fonte e ogni pagina ha un codice con cui chiunque può verificarlo online. La valutazione del sinistro resta alla compagnia.
+
+## Il servizio
+
+- [Controlla cosa è successo sul tuo indirizzo](https://pioveva.it/controlla): Scegli indirizzo e giorno: in un minuto sai se c’è stata grandine, vento forte o un nubifragio. Gratis e senza registrazione.
+- [Prezzi](https://pioveva.it/prezzi): Sintesi meteo 29 €, Fascicolo evento 59 €, Analisi del punto contestato 89 € (IVA inclusa); consegna urgente +12 €
+- [Il fascicolo](https://pioveva.it/fascicolo): Com’è fatto il fascicolo evento meteorologico, pagina per pagina: sintesi, radar, stazioni, area colpita, polizza, fonti e limiti.
+- [Verifica un fascicolo](https://pioveva.it/verifica): Hai ricevuto un fascicolo Pioveva? Inserisci il codice di verifica o carica il PDF: vedi subito se è l’originale, quando è stato emesso e per quale indirizzo.
+
+## Guide
+
+- [Sinistro respinto per eventi atmosferici: cosa fare](https://pioveva.it/guida-sinistro-respinto): L’assicurazione non paga la grandine o il danno da vento? Un rifiuto non chiude la pratica. Ecco come leggere la lettera, quali prove raccogliere e come scrivere il reclamo, passo per passo.
+- [Denuncia del sinistro entro 3 giorni: cosa fare e cosa scrivere](https://pioveva.it/guida-denuncia-3-giorni): Grandine, vento o nubifragio: la denuncia all’assicurazione ha una scadenza breve. Ecco cosa dice la legge, come contare i giorni, cosa scrivere e come inviarla senza errori.
+- [La «pluralità di enti» nelle polizze: cos’è e come si prova](https://pioveva.it/guida-pluralita-di-enti): Molte polizze casa e condominio pagano grandine e vento solo se l’evento ha colpito una zona, non un solo edificio. Ecco cosa chiede questa clausola e quali prove la soddisfano.
+- [Grandine sull’auto: cosa fare con l’assicurazione](https://pioveva.it/guida-grandine-auto): L’auto è piena di bolli dopo la grandinata? Ecco quando l’assicurazione paga, cosa fare nei primi giorni, come scegliere la carrozzeria e come rispondere se la compagnia contesta data o luogo.
+- [Danni da fulmine e sovratensione: cosa fare](https://pioveva.it/guida-danni-fulmine): Un temporale, un colpo vicino, e il giorno dopo la caldaia, il televisore o il cancello automatico non funzionano più. Come capire se la polizza copre il danno e come dimostrare che il temporale c'è stato.
+- [Neve sul tetto: crolli, cedimenti e infiltrazioni](https://pioveva.it/guida-neve-tetto): Una nevicata abbondante può sfondare una tettoia, piegare un capannone o far entrare acqua dal tetto. Cosa copre la garanzia sovraccarico neve e come dimostrare quanta neve c'era.
+- [Allagamenti ed esondazioni: cosa copre la polizza](https://pioveva.it/guida-allagamento): Cantina piena d'acqua, garage allagato, un fiume uscito dagli argini. Quando paga la garanzia eventi atmosferici, quando serve la garanzia alluvione, e come dimostrare da dove è arrivata l'acqua.
+- [Danni da vento: tetti, tende e alberi caduti](https://pioveva.it/guida-danni-vento): Tegole volate via, tende strappate, un albero sulla recinzione. Quando la polizza paga i danni da vento, cosa significa la soglia di velocità scritta nel contratto e come dimostrare la forza delle raffiche.
+- [Infiltrazioni dopo la pioggia: cosa copre la polizza](https://pioveva.it/guida-infiltrazioni-pioggia): Una macchia sul soffitto dopo il nubifragio non basta per essere indennizzati. Ecco dove passa il confine tra danno da evento atmosferico e infiltrazione da usura, e come descrivere e provare il tuo caso.
+- [Grandine sul tetto del condominio: guida per amministratori](https://pioveva.it/guida-grandine-tetto-condominio): Tegole rotte, lucernari bucati, infiltrazioni negli ultimi piani. Cosa deve fare l’amministratore dopo una grandinata: messa in sicurezza, denuncia, perizia, assemblea e prove per la polizza globale fabbricati.
+- [Arbitro Assicurativo: come funziona il ricorso](https://pioveva.it/guida-arbitro-assicurativo): Hai fatto reclamo e la compagnia non ti ha dato ragione? L’Arbitro Assicurativo risolve le liti senza andare dal giudice: online, senza avvocato obbligatorio, con un costo contenuto. Ecco come si usa.
+- [Perizia di parte: quando serve e come scegliere il perito](https://pioveva.it/guida-perizia-di-parte): Il perito della compagnia lavora per la compagnia. Se la sua stima è bassa, o attribuisce il danno all’usura, puoi farti assistere da un tuo perito. Ecco quando conviene, chi può farla, quanto può costare e cosa chiedere prima di incaricarlo.
+- [Franchigia e scoperto: la differenza, con esempi](https://pioveva.it/guida-franchigia-scoperto): La compagnia ti paga meno del preventivo? Spesso il motivo è scritto nel contratto: franchigia, scoperto, limite di indennizzo. Ecco cosa vogliono dire e come rifare il conto, con esempi numerici.
+- [Prescrizione: entro quando chiedere l’indennizzo](https://pioveva.it/guida-prescrizione): I diritti che nascono da una polizza danni si prescrivono in 2 anni. Ecco da quando si contano, cosa li interrompe, perché un reclamo non sempre basta e come evitare di perdere il diritto mentre la pratica va avanti.
+- [Come fotografare i danni per l’assicurazione](https://pioveva.it/guida-foto-danni): Le foto sono la prima prova di un sinistro, e spesso l’unica del danno prima della riparazione. Ecco quali foto fare, in che ordine, come conservarle senza perdere data e luogo, e come consegnarle.
+
+## Metodo e fonti
+
+- [Metodo e limiti](https://pioveva.it/metodo): Come costruiamo un fascicolo: quali dati scegliamo, con quali soglie, come calcoliamo l’area colpita e cosa il documento non può dire. Pagina pensata per periti, liquidatori e avvocati.
+- [Fonti e licenze](https://pioveva.it/fonti-e-licenze): Ogni numero nei nostri fascicoli ha una fonte ufficiale, citata con la sua licenza. Qui l’elenco completo, con cosa usiamo e i limiti di ogni fonte.
+- [Chi siamo e come lavoriamo](https://pioveva.it/chi-siamo): Pioveva ricostruisce l’evento meteo sul punto esatto del danno e lo documenta in un fascicolo che chiunque può verificare.

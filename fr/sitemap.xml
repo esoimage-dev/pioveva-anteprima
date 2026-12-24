@@ -1,133 +1,312 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 <url>
 <loc>https://dossiertempete.fr/</loc>
-<changefreq>weekly</changefreq>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://dossiertempete.fr/" />
+<xhtml:link rel="alternate" hreflang="en-FR" href="https://dossiertempete.fr/en" />
 <priority>1</priority>
 </url>
 <url>
-<loc>https://dossiertempete.fr/verifica</loc>
-<changefreq>monthly</changefreq>
+<loc>https://dossiertempete.fr/en</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://dossiertempete.fr/" />
+<xhtml:link rel="alternate" hreflang="en-FR" href="https://dossiertempete.fr/en" />
+<priority>1</priority>
+</url>
+<url>
+<loc>https://dossiertempete.fr/verification-gratuite</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://dossiertempete.fr/verification-gratuite" />
+<xhtml:link rel="alternate" hreflang="en-FR" href="https://dossiertempete.fr/en/verification-gratuite" />
 <priority>0.8</priority>
 </url>
 <url>
-<loc>https://dossiertempete.fr/prezzi</loc>
-<changefreq>monthly</changefreq>
+<loc>https://dossiertempete.fr/en/verification-gratuite</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://dossiertempete.fr/verification-gratuite" />
+<xhtml:link rel="alternate" hreflang="en-FR" href="https://dossiertempete.fr/en/verification-gratuite" />
 <priority>0.8</priority>
 </url>
 <url>
-<loc>https://dossiertempete.fr/pacchetti</loc>
-<changefreq>monthly</changefreq>
+<loc>https://dossiertempete.fr/tarifs</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://dossiertempete.fr/tarifs" />
+<xhtml:link rel="alternate" hreflang="en-FR" href="https://dossiertempete.fr/en/tarifs" />
 <priority>0.8</priority>
 </url>
 <url>
-<loc>https://dossiertempete.fr/cantieri</loc>
-<changefreq>monthly</changefreq>
+<loc>https://dossiertempete.fr/en/tarifs</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://dossiertempete.fr/tarifs" />
+<xhtml:link rel="alternate" hreflang="en-FR" href="https://dossiertempete.fr/en/tarifs" />
 <priority>0.8</priority>
 </url>
 <url>
-<loc>https://dossiertempete.fr/fascicolo</loc>
-<changefreq>monthly</changefreq>
+<loc>https://dossiertempete.fr/dossier-meteo</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://dossiertempete.fr/dossier-meteo" />
+<xhtml:link rel="alternate" hreflang="en-FR" href="https://dossiertempete.fr/en/dossier-meteo" />
 <priority>0.8</priority>
 </url>
 <url>
-<loc>https://dossiertempete.fr/sinistro-respinto</loc>
-<changefreq>monthly</changefreq>
+<loc>https://dossiertempete.fr/en/dossier-meteo</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://dossiertempete.fr/dossier-meteo" />
+<xhtml:link rel="alternate" hreflang="en-FR" href="https://dossiertempete.fr/en/dossier-meteo" />
 <priority>0.8</priority>
 </url>
 <url>
-<loc>https://dossiertempete.fr/contatti</loc>
-<changefreq>monthly</changefreq>
+<loc>https://dossiertempete.fr/sinistre-refuse</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://dossiertempete.fr/sinistre-refuse" />
+<xhtml:link rel="alternate" hreflang="en-FR" href="https://dossiertempete.fr/en/sinistre-refuse" />
 <priority>0.8</priority>
 </url>
 <url>
-<loc>https://dossiertempete.fr/avvisi</loc>
-<changefreq>monthly</changefreq>
+<loc>https://dossiertempete.fr/en/sinistre-refuse</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://dossiertempete.fr/sinistre-refuse" />
+<xhtml:link rel="alternate" hreflang="en-FR" href="https://dossiertempete.fr/en/sinistre-refuse" />
 <priority>0.8</priority>
 </url>
 <url>
-<loc>https://dossiertempete.fr/amministratori</loc>
-<changefreq>monthly</changefreq>
+<loc>https://dossiertempete.fr/syndics</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://dossiertempete.fr/syndics" />
+<xhtml:link rel="alternate" hreflang="en-FR" href="https://dossiertempete.fr/en/syndics" />
 <priority>0.8</priority>
 </url>
 <url>
-<loc>https://dossiertempete.fr/periti-e-avvocati</loc>
-<changefreq>monthly</changefreq>
+<loc>https://dossiertempete.fr/en/syndics</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://dossiertempete.fr/syndics" />
+<xhtml:link rel="alternate" hreflang="en-FR" href="https://dossiertempete.fr/en/syndics" />
 <priority>0.8</priority>
 </url>
 <url>
-<loc>https://dossiertempete.fr/chi-siamo</loc>
-<changefreq>monthly</changefreq>
+<loc>https://dossiertempete.fr/experts-avocats</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://dossiertempete.fr/experts-avocats" />
+<xhtml:link rel="alternate" hreflang="en-FR" href="https://dossiertempete.fr/en/experts-avocats" />
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://dossiertempete.fr/en/experts-avocats</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://dossiertempete.fr/experts-avocats" />
+<xhtml:link rel="alternate" hreflang="en-FR" href="https://dossiertempete.fr/en/experts-avocats" />
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://dossiertempete.fr/professionnels</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://dossiertempete.fr/professionnels" />
+<xhtml:link rel="alternate" hreflang="en-FR" href="https://dossiertempete.fr/en/professionnels" />
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://dossiertempete.fr/en/professionnels</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://dossiertempete.fr/professionnels" />
+<xhtml:link rel="alternate" hreflang="en-FR" href="https://dossiertempete.fr/en/professionnels" />
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://dossiertempete.fr/chantiers</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://dossiertempete.fr/chantiers" />
+<xhtml:link rel="alternate" hreflang="en-FR" href="https://dossiertempete.fr/en/chantiers" />
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://dossiertempete.fr/en/chantiers</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://dossiertempete.fr/chantiers" />
+<xhtml:link rel="alternate" hreflang="en-FR" href="https://dossiertempete.fr/en/chantiers" />
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://dossiertempete.fr/alertes-meteo</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://dossiertempete.fr/alertes-meteo" />
+<xhtml:link rel="alternate" hreflang="en-FR" href="https://dossiertempete.fr/en/alertes-meteo" />
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://dossiertempete.fr/en/alertes-meteo</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://dossiertempete.fr/alertes-meteo" />
+<xhtml:link rel="alternate" hreflang="en-FR" href="https://dossiertempete.fr/en/alertes-meteo" />
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://dossiertempete.fr/authentifier</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://dossiertempete.fr/authentifier" />
+<xhtml:link rel="alternate" hreflang="en-FR" href="https://dossiertempete.fr/en/authentifier" />
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://dossiertempete.fr/en/authentifier</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://dossiertempete.fr/authentifier" />
+<xhtml:link rel="alternate" hreflang="en-FR" href="https://dossiertempete.fr/en/authentifier" />
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://dossiertempete.fr/contact</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://dossiertempete.fr/contact" />
+<xhtml:link rel="alternate" hreflang="en-FR" href="https://dossiertempete.fr/en/contact" />
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://dossiertempete.fr/en/contact</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://dossiertempete.fr/contact" />
+<xhtml:link rel="alternate" hreflang="en-FR" href="https://dossiertempete.fr/en/contact" />
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://dossiertempete.fr/qui-sommes-nous</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://dossiertempete.fr/qui-sommes-nous" />
+<xhtml:link rel="alternate" hreflang="en-FR" href="https://dossiertempete.fr/en/qui-sommes-nous" />
+<lastmod>2026-12-24</lastmod>
 <priority>0.6</priority>
 </url>
 <url>
-<loc>https://dossiertempete.fr/metodo</loc>
-<changefreq>monthly</changefreq>
+<loc>https://dossiertempete.fr/en/qui-sommes-nous</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://dossiertempete.fr/qui-sommes-nous" />
+<xhtml:link rel="alternate" hreflang="en-FR" href="https://dossiertempete.fr/en/qui-sommes-nous" />
+<lastmod>2026-12-24</lastmod>
 <priority>0.6</priority>
 </url>
 <url>
-<loc>https://dossiertempete.fr/fonti-e-licenze</loc>
-<changefreq>monthly</changefreq>
+<loc>https://dossiertempete.fr/methode</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://dossiertempete.fr/methode" />
+<xhtml:link rel="alternate" hreflang="en-FR" href="https://dossiertempete.fr/en/methode" />
+<lastmod>2026-12-20</lastmod>
 <priority>0.6</priority>
 </url>
 <url>
-<loc>https://dossiertempete.fr/agricoltori</loc>
-<changefreq>monthly</changefreq>
+<loc>https://dossiertempete.fr/en/methode</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://dossiertempete.fr/methode" />
+<xhtml:link rel="alternate" hreflang="en-FR" href="https://dossiertempete.fr/en/methode" />
+<lastmod>2026-12-20</lastmod>
 <priority>0.6</priority>
 </url>
 <url>
-<loc>https://dossiertempete.fr/guide</loc>
-<changefreq>monthly</changefreq>
+<loc>https://dossiertempete.fr/sources</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://dossiertempete.fr/sources" />
+<xhtml:link rel="alternate" hreflang="en-FR" href="https://dossiertempete.fr/en/sources" />
+<lastmod>2026-12-20</lastmod>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://dossiertempete.fr/en/sources</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://dossiertempete.fr/sources" />
+<xhtml:link rel="alternate" hreflang="en-FR" href="https://dossiertempete.fr/en/sources" />
+<lastmod>2026-12-20</lastmod>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://dossiertempete.fr/agriculteurs</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://dossiertempete.fr/agriculteurs" />
+<xhtml:link rel="alternate" hreflang="en-FR" href="https://dossiertempete.fr/en/agriculteurs" />
+<lastmod>2026-12-20</lastmod>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://dossiertempete.fr/en/agriculteurs</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://dossiertempete.fr/agriculteurs" />
+<xhtml:link rel="alternate" hreflang="en-FR" href="https://dossiertempete.fr/en/agriculteurs" />
+<lastmod>2026-12-20</lastmod>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://dossiertempete.fr/guides</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://dossiertempete.fr/guides" />
+<xhtml:link rel="alternate" hreflang="en-FR" href="https://dossiertempete.fr/en/guides" />
+<lastmod>2026-12-20</lastmod>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://dossiertempete.fr/en/guides</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://dossiertempete.fr/guides" />
+<xhtml:link rel="alternate" hreflang="en-FR" href="https://dossiertempete.fr/en/guides" />
+<lastmod>2026-12-20</lastmod>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://dossiertempete.fr/sinistre-tempete-grele</loc>
-<changefreq>monthly</changefreq>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://dossiertempete.fr/sinistre-tempete-grele" />
+<xhtml:link rel="alternate" hreflang="en-FR" href="https://dossiertempete.fr/en/sinistre-tempete-grele" />
+<lastmod>2026-12-20</lastmod>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://dossiertempete.fr/en/sinistre-tempete-grele</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://dossiertempete.fr/sinistre-tempete-grele" />
+<xhtml:link rel="alternate" hreflang="en-FR" href="https://dossiertempete.fr/en/sinistre-tempete-grele" />
+<lastmod>2026-12-20</lastmod>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://dossiertempete.fr/tempete-ciaran</loc>
-<changefreq>monthly</changefreq>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://dossiertempete.fr/tempete-ciaran" />
+<xhtml:link rel="alternate" hreflang="en-FR" href="https://dossiertempete.fr/en/tempete-ciaran" />
+<lastmod>2026-12-20</lastmod>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://dossiertempete.fr/en/tempete-ciaran</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://dossiertempete.fr/tempete-ciaran" />
+<xhtml:link rel="alternate" hreflang="en-FR" href="https://dossiertempete.fr/en/tempete-ciaran" />
+<lastmod>2026-12-20</lastmod>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://dossiertempete.fr/tempete-domingos</loc>
-<changefreq>monthly</changefreq>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://dossiertempete.fr/tempete-domingos" />
+<xhtml:link rel="alternate" hreflang="en-FR" href="https://dossiertempete.fr/en/tempete-domingos" />
+<lastmod>2026-12-20</lastmod>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://dossiertempete.fr/en/tempete-domingos</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://dossiertempete.fr/tempete-domingos" />
+<xhtml:link rel="alternate" hreflang="en-FR" href="https://dossiertempete.fr/en/tempete-domingos" />
+<lastmod>2026-12-20</lastmod>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://dossiertempete.fr/refus-assureur-mediation</loc>
-<changefreq>monthly</changefreq>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://dossiertempete.fr/refus-assureur-mediation" />
+<xhtml:link rel="alternate" hreflang="en-FR" href="https://dossiertempete.fr/en/refus-assureur-mediation" />
+<lastmod>2026-12-20</lastmod>
 <priority>0.7</priority>
 </url>
 <url>
-<loc>https://dossiertempete.fr/note-legali</loc>
-<changefreq>monthly</changefreq>
+<loc>https://dossiertempete.fr/en/refus-assureur-mediation</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://dossiertempete.fr/refus-assureur-mediation" />
+<xhtml:link rel="alternate" hreflang="en-FR" href="https://dossiertempete.fr/en/refus-assureur-mediation" />
+<lastmod>2026-12-20</lastmod>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://dossiertempete.fr/mentions-legales</loc>
+<lastmod>2026-12-24</lastmod>
 <priority>0.2</priority>
 </url>
 <url>
-<loc>https://dossiertempete.fr/privacy</loc>
-<changefreq>monthly</changefreq>
+<loc>https://dossiertempete.fr/confidentialite</loc>
+<lastmod>2026-12-24</lastmod>
 <priority>0.2</priority>
 </url>
 <url>
-<loc>https://dossiertempete.fr/cookie</loc>
-<changefreq>monthly</changefreq>
+<loc>https://dossiertempete.fr/cookies</loc>
+<lastmod>2026-12-24</lastmod>
 <priority>0.2</priority>
 </url>
 <url>
-<loc>https://dossiertempete.fr/termini</loc>
-<changefreq>monthly</changefreq>
+<loc>https://dossiertempete.fr/conditions-utilisation</loc>
+<lastmod>2026-12-24</lastmod>
 <priority>0.2</priority>
 </url>
 <url>
-<loc>https://dossiertempete.fr/condizioni-di-vendita</loc>
-<changefreq>monthly</changefreq>
+<loc>https://dossiertempete.fr/conditions-de-vente</loc>
+<lastmod>2026-12-24</lastmod>
 <priority>0.2</priority>
 </url>
 <url>
-<loc>https://dossiertempete.fr/accessibilita</loc>
-<changefreq>monthly</changefreq>
+<loc>https://dossiertempete.fr/accessibilite</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://dossiertempete.fr/accessibilite" />
+<xhtml:link rel="alternate" hreflang="en-FR" href="https://dossiertempete.fr/en/accessibilite" />
+<lastmod>2026-12-24</lastmod>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://dossiertempete.fr/en/accessibilite</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://dossiertempete.fr/accessibilite" />
+<xhtml:link rel="alternate" hreflang="en-FR" href="https://dossiertempete.fr/en/accessibilite" />
+<lastmod>2026-12-24</lastmod>
 <priority>0.6</priority>
 </url>
 </urlset>

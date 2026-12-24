@@ -1,0 +1,25 @@
+# Dossier Tempête
+
+> Dossier Tempête reconstitue la météo à une adresse, un jour et une heure donnés, en France. Le dossier obtenu se joint à la déclaration de sinistre : tempête, pluies violentes, inondation.
+
+La vérification d’une adresse est gratuite et sans inscription. Le dossier arrive en PDF par e-mail sous 2 jours ouvrés ; chaque valeur cite sa source et chaque page porte un code qui permet à chacun de le vérifier en ligne. L’évaluation du sinistre reste du ressort de l’assureur.
+
+## Le service
+
+- [Vérifiez ce qui s’est passé à votre adresse](https://dossiertempete.fr/verification-gratuite): Choisissez l’adresse et le jour : en une minute, vous savez s’il y a eu un vent fort ou une pluie intense. Gratuit, sans inscription.
+- [Tarifs](https://dossiertempete.fr/tarifs): Synthèse météo 29 €, Dossier météo 59 €, Analyse du point contesté 89 € (TVA comprise); livraison urgente +12 €
+- [Le dossier](https://dossiertempete.fr/dossier-meteo): Comment est construit le dossier météo, page par page : synthèse, stations, secteur touché, contrat, sources et limites.
+- [Vérifier un dossier](https://dossiertempete.fr/authentifier): Vous avez reçu un Dossier Tempête ? Saisissez le code de vérification ou déposez le PDF : vous voyez tout de suite si c'est l'original, quand il a été émis et pour quelle adresse.
+
+## Guides
+
+- [Tempête, grêle, neige : déclarer le sinistre et prouver l'événement](https://dossiertempete.fr/sinistre-tempete-grele): La garantie tempête-grêle-neige figure dans la plupart des contrats habitation. Voici les délais, les seuils et les preuves qui comptent.
+- [Tempête Ciarán, novembre 2023 : déclarer le sinistre](https://dossiertempete.fr/tempete-ciaran): La tempête Ciarán a frappé le nord-ouest de la France dans la nuit du 1er au 2 novembre 2023, avec trois départements en vigilance rouge. Ce qui a été mesuré, et ce que cela change pour votre dossier.
+- [Tempête Domingos, novembre 2023 : déclarer le sinistre](https://dossiertempete.fr/tempete-domingos): Deux jours après Ciarán, la tempête Domingos a touché l'ouest et le centre-ouest de la France. Ce qui a été mesuré, et ce que cela change pour votre dossier.
+- [Refus de l'assureur : réclamation et Médiation de l'Assurance](https://dossiertempete.fr/refus-assureur-mediation): Si votre sinistre est refusé ou si vous contestez l'indemnisation, il existe une voie gratuite : la réclamation, puis la Médiation de l'Assurance.
+
+## Méthode et sources
+
+- [Méthode et limites](https://dossiertempete.fr/methode): Comment nous construisons un dossier : quelles données, quels seuils, comment nous comparons les sources et ce que le document ne peut pas dire.
+- [Sources et licences](https://dossiertempete.fr/sources): Chaque chiffre de nos dossiers vient d’une source nommée, citée avec sa licence. Voici la liste complète pour la France, avec ce que nous utilisons, les limites de chaque source et où nous en sommes.
+- [Qui sommes-nous](https://dossiertempete.fr/qui-sommes-nous): Dossier Tempête reconstitue l'événement météo à l'endroit exact du dommage et le documente dans un dossier que chacun peut vérifier.
