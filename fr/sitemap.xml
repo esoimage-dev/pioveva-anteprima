@@ -61,6 +61,18 @@
 <priority>0.8</priority>
 </url>
 <url>
+<loc>https://dossiertempete.fr/carrossiers</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://dossiertempete.fr/carrossiers" />
+<xhtml:link rel="alternate" hreflang="en-FR" href="https://dossiertempete.fr/en/carrossiers" />
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://dossiertempete.fr/en/carrossiers</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://dossiertempete.fr/carrossiers" />
+<xhtml:link rel="alternate" hreflang="en-FR" href="https://dossiertempete.fr/en/carrossiers" />
+<priority>0.8</priority>
+</url>
+<url>
 <loc>https://dossiertempete.fr/syndics</loc>
 <xhtml:link rel="alternate" hreflang="fr-FR" href="https://dossiertempete.fr/syndics" />
 <xhtml:link rel="alternate" hreflang="en-FR" href="https://dossiertempete.fr/en/syndics" />
@@ -176,14 +188,14 @@
 <loc>https://dossiertempete.fr/sources</loc>
 <xhtml:link rel="alternate" hreflang="fr-FR" href="https://dossiertempete.fr/sources" />
 <xhtml:link rel="alternate" hreflang="en-FR" href="https://dossiertempete.fr/en/sources" />
-<lastmod>2026-12-20</lastmod>
+<lastmod>2026-12-24</lastmod>
 <priority>0.6</priority>
 </url>
 <url>
 <loc>https://dossiertempete.fr/en/sources</loc>
 <xhtml:link rel="alternate" hreflang="fr-FR" href="https://dossiertempete.fr/sources" />
 <xhtml:link rel="alternate" hreflang="en-FR" href="https://dossiertempete.fr/en/sources" />
-<lastmod>2026-12-20</lastmod>
+<lastmod>2026-12-24</lastmod>
 <priority>0.6</priority>
 </url>
 <url>
@@ -285,6 +297,34 @@
 <priority>0.7</priority>
 </url>
 <url>
+<loc>https://dossiertempete.fr/tempete-domingos</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://dossiertempete.fr/tempete-domingos" />
+<xhtml:link rel="alternate" hreflang="en-FR" href="https://dossiertempete.fr/en/tempete-domingos" />
+<lastmod>2026-12-24</lastmod>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://dossiertempete.fr/en/tempete-domingos</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://dossiertempete.fr/tempete-domingos" />
+<xhtml:link rel="alternate" hreflang="en-FR" href="https://dossiertempete.fr/en/tempete-domingos" />
+<lastmod>2026-12-24</lastmod>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://dossiertempete.fr/tempete-ciaran</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://dossiertempete.fr/tempete-ciaran" />
+<xhtml:link rel="alternate" hreflang="en-FR" href="https://dossiertempete.fr/en/tempete-ciaran" />
+<lastmod>2026-12-24</lastmod>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://dossiertempete.fr/en/tempete-ciaran</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://dossiertempete.fr/tempete-ciaran" />
+<xhtml:link rel="alternate" hreflang="en-FR" href="https://dossiertempete.fr/en/tempete-ciaran" />
+<lastmod>2026-12-24</lastmod>
+<priority>0.7</priority>
+</url>
+<url>
 <loc>https://dossiertempete.fr/sinistre-tempete-grele</loc>
 <xhtml:link rel="alternate" hreflang="fr-FR" href="https://dossiertempete.fr/sinistre-tempete-grele" />
 <xhtml:link rel="alternate" hreflang="en-FR" href="https://dossiertempete.fr/en/sinistre-tempete-grele" />
@@ -295,34 +335,6 @@
 <loc>https://dossiertempete.fr/en/sinistre-tempete-grele</loc>
 <xhtml:link rel="alternate" hreflang="fr-FR" href="https://dossiertempete.fr/sinistre-tempete-grele" />
 <xhtml:link rel="alternate" hreflang="en-FR" href="https://dossiertempete.fr/en/sinistre-tempete-grele" />
-<lastmod>2026-12-20</lastmod>
-<priority>0.7</priority>
-</url>
-<url>
-<loc>https://dossiertempete.fr/tempete-ciaran</loc>
-<xhtml:link rel="alternate" hreflang="fr-FR" href="https://dossiertempete.fr/tempete-ciaran" />
-<xhtml:link rel="alternate" hreflang="en-FR" href="https://dossiertempete.fr/en/tempete-ciaran" />
-<lastmod>2026-12-20</lastmod>
-<priority>0.7</priority>
-</url>
-<url>
-<loc>https://dossiertempete.fr/en/tempete-ciaran</loc>
-<xhtml:link rel="alternate" hreflang="fr-FR" href="https://dossiertempete.fr/tempete-ciaran" />
-<xhtml:link rel="alternate" hreflang="en-FR" href="https://dossiertempete.fr/en/tempete-ciaran" />
-<lastmod>2026-12-20</lastmod>
-<priority>0.7</priority>
-</url>
-<url>
-<loc>https://dossiertempete.fr/tempete-domingos</loc>
-<xhtml:link rel="alternate" hreflang="fr-FR" href="https://dossiertempete.fr/tempete-domingos" />
-<xhtml:link rel="alternate" hreflang="en-FR" href="https://dossiertempete.fr/en/tempete-domingos" />
-<lastmod>2026-12-20</lastmod>
-<priority>0.7</priority>
-</url>
-<url>
-<loc>https://dossiertempete.fr/en/tempete-domingos</loc>
-<xhtml:link rel="alternate" hreflang="fr-FR" href="https://dossiertempete.fr/tempete-domingos" />
-<xhtml:link rel="alternate" hreflang="en-FR" href="https://dossiertempete.fr/en/tempete-domingos" />
 <lastmod>2026-12-20</lastmod>
 <priority>0.7</priority>
 </url>

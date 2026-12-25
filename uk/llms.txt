@@ -6,10 +6,10 @@ Checking an address is free, with no sign-up. The report arrives as a PDF by ema
 
 ## The service
 
-- [Check what happened at your address](https://stormwitness.co.uk/check): Pick an address and a day: in a minute you know whether there was torrential rain. Free, no sign-up.
+- [Check what happened at your address](https://stormwitness.co.uk/check): Pick an address and a day: in a minute you know whether there was hail, strong wind or torrential rain. Free, no sign-up.
 - [Pricing](https://stormwitness.co.uk/pricing): Weather Summary £29, Event Report £59 (VAT included); priority delivery +£12
-- [The report](https://stormwitness.co.uk/weather-report): How the Event Report is built, page by page: summary, gauges and stations, policy, sources and limits.
-- [Verify a report](https://stormwitness.co.uk/verify): Received a Stormwitness report? Enter the verification code or upload the PDF: see at once whether it's the original, when it was issued and for which address.
+- [The report](https://stormwitness.co.uk/weather-report): How the weather event report is built, page by page: summary, radar, stations, area hit, policy, sources and limits.
+- [Verify a report](https://stormwitness.co.uk/verify): Received a Stormwitness report? Enter the verification code or upload the PDF: see at once whether it’s the original, when it was issued and for which address.
 
 ## Guides
 
@@ -18,12 +18,12 @@ Checking an address is free, with no sign-up. The report arrives as a PDF by ema
 - [Storm Claudia, November 2025: rainfall by county](https://stormwitness.co.uk/storm-claudia): On 14 and 15 November 2025, Storm Claudia brought flooding to the Welsh borders and heavy rain to the Midlands. How much rain fell near you, and what it means for a claim.
 - [Storm damage claims: how the weather is assessed](https://stormwitness.co.uk/storm-damage-claims): Most home policies cover storm damage, but “storm” has a meaning. Here is how insurers and the Financial Ombudsman Service look at the weather on the day.
 - [Storm claim refused for wear and tear](https://stormwitness.co.uk/storm-claim-wear-and-tear): “Wear and tear” and “gradual deterioration” are the most common reasons a storm claim is turned down. Here is how the Financial Ombudsman Service looks at them.
-- [Storm Darragh, December 2024: making a claim](https://stormwitness.co.uk/storm-darragh): Storm Darragh brought red-warning winds to Wales and south-west England on 6 and 7 December 2024. What was measured, and what it means if you are claiming for damage.
-- [Storm Éowyn, January 2025: making a claim](https://stormwitness.co.uk/storm-eowyn): Storm Éowyn brought red-warning winds to Northern Ireland and Scotland on 24 January 2025, with a gust of 100 mph. What was measured, and what it means if you are claiming.
+- [Storm Darragh, December 2024: strongest gusts by area](https://stormwitness.co.uk/storm-darragh): On 6 and 7 December 2024, Darragh brought red-warning winds to Wales and the Bristol Channel, with a gust of 96 mph. The strongest readings, and what they mean for a claim.
+- [Storm Éowyn, January 2025: strongest gusts by area](https://stormwitness.co.uk/storm-eowyn): On 24 January 2025, Éowyn brought red-warning winds to Northern Ireland and Scotland, with a gust of 100 mph. The strongest readings, and what they mean for a claim.
 - [Complaining to your insurer and the Financial Ombudsman](https://stormwitness.co.uk/financial-ombudsman-complaints): If your claim is declined or you disagree with the settlement, there is a free route: a complaint to your insurer, then the Financial Ombudsman Service.
 
 ## Method and sources
 
 - [Method and limits](https://stormwitness.co.uk/method): How we build a report: which data, which thresholds, how we compare sources and what the document cannot say.
-- [Sources and licences](https://stormwitness.co.uk/sources): Every number in our reports comes from a named source, cited with its licence. Here is the full list for the UK, with what we use, the limits of each source and where it stands.
+- [Sources and licences](https://stormwitness.co.uk/sources): Every number in our reports comes from a named source, cited with its licence. Here’s which ones we use in the UK, and what for.
 - [About us](https://stormwitness.co.uk/about): Stormwitness reconstructs the weather event at the exact place of the damage and documents it in a report anyone can verify.
