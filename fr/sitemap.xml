@@ -216,14 +216,14 @@
 <loc>https://dossiertempete.fr/guides</loc>
 <xhtml:link rel="alternate" hreflang="fr-FR" href="https://dossiertempete.fr/guides" />
 <xhtml:link rel="alternate" hreflang="en-FR" href="https://dossiertempete.fr/en/guides" />
-<lastmod>2026-12-20</lastmod>
+<lastmod>2026-12-25</lastmod>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://dossiertempete.fr/en/guides</loc>
 <xhtml:link rel="alternate" hreflang="fr-FR" href="https://dossiertempete.fr/guides" />
 <xhtml:link rel="alternate" hreflang="en-FR" href="https://dossiertempete.fr/en/guides" />
-<lastmod>2026-12-20</lastmod>
+<lastmod>2026-12-25</lastmod>
 <priority>0.7</priority>
 </url>
 <url>
@@ -350,6 +350,118 @@
 <xhtml:link rel="alternate" hreflang="fr-FR" href="https://dossiertempete.fr/refus-assureur-mediation" />
 <xhtml:link rel="alternate" hreflang="en-FR" href="https://dossiertempete.fr/en/refus-assureur-mediation" />
 <lastmod>2026-12-20</lastmod>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://dossiertempete.fr/grele-voiture-assurance</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://dossiertempete.fr/grele-voiture-assurance" />
+<xhtml:link rel="alternate" hreflang="en-FR" href="https://dossiertempete.fr/en/grele-voiture-assurance" />
+<lastmod>2026-12-25</lastmod>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://dossiertempete.fr/en/grele-voiture-assurance</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://dossiertempete.fr/grele-voiture-assurance" />
+<xhtml:link rel="alternate" hreflang="en-FR" href="https://dossiertempete.fr/en/grele-voiture-assurance" />
+<lastmod>2026-12-25</lastmod>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://dossiertempete.fr/inondation-catastrophe-naturelle</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://dossiertempete.fr/inondation-catastrophe-naturelle" />
+<xhtml:link rel="alternate" hreflang="en-FR" href="https://dossiertempete.fr/en/inondation-catastrophe-naturelle" />
+<lastmod>2026-12-25</lastmod>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://dossiertempete.fr/en/inondation-catastrophe-naturelle</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://dossiertempete.fr/inondation-catastrophe-naturelle" />
+<xhtml:link rel="alternate" hreflang="en-FR" href="https://dossiertempete.fr/en/inondation-catastrophe-naturelle" />
+<lastmod>2026-12-25</lastmod>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://dossiertempete.fr/neige-toiture-assurance</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://dossiertempete.fr/neige-toiture-assurance" />
+<xhtml:link rel="alternate" hreflang="en-FR" href="https://dossiertempete.fr/en/neige-toiture-assurance" />
+<lastmod>2026-12-25</lastmod>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://dossiertempete.fr/en/neige-toiture-assurance</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://dossiertempete.fr/neige-toiture-assurance" />
+<xhtml:link rel="alternate" hreflang="en-FR" href="https://dossiertempete.fr/en/neige-toiture-assurance" />
+<lastmod>2026-12-25</lastmod>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://dossiertempete.fr/foudre-dommages-electriques</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://dossiertempete.fr/foudre-dommages-electriques" />
+<xhtml:link rel="alternate" hreflang="en-FR" href="https://dossiertempete.fr/en/foudre-dommages-electriques" />
+<lastmod>2026-12-25</lastmod>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://dossiertempete.fr/en/foudre-dommages-electriques</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://dossiertempete.fr/foudre-dommages-electriques" />
+<xhtml:link rel="alternate" hreflang="en-FR" href="https://dossiertempete.fr/en/foudre-dommages-electriques" />
+<lastmod>2026-12-25</lastmod>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://dossiertempete.fr/arbre-tombe-tempete</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://dossiertempete.fr/arbre-tombe-tempete" />
+<xhtml:link rel="alternate" hreflang="en-FR" href="https://dossiertempete.fr/en/arbre-tombe-tempete" />
+<lastmod>2026-12-25</lastmod>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://dossiertempete.fr/en/arbre-tombe-tempete</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://dossiertempete.fr/arbre-tombe-tempete" />
+<xhtml:link rel="alternate" hreflang="en-FR" href="https://dossiertempete.fr/en/arbre-tombe-tempete" />
+<lastmod>2026-12-25</lastmod>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://dossiertempete.fr/delai-declaration-sinistre</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://dossiertempete.fr/delai-declaration-sinistre" />
+<xhtml:link rel="alternate" hreflang="en-FR" href="https://dossiertempete.fr/en/delai-declaration-sinistre" />
+<lastmod>2026-12-25</lastmod>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://dossiertempete.fr/en/delai-declaration-sinistre</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://dossiertempete.fr/delai-declaration-sinistre" />
+<xhtml:link rel="alternate" hreflang="en-FR" href="https://dossiertempete.fr/en/delai-declaration-sinistre" />
+<lastmod>2026-12-25</lastmod>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://dossiertempete.fr/photos-preuves-sinistre</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://dossiertempete.fr/photos-preuves-sinistre" />
+<xhtml:link rel="alternate" hreflang="en-FR" href="https://dossiertempete.fr/en/photos-preuves-sinistre" />
+<lastmod>2026-12-25</lastmod>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://dossiertempete.fr/en/photos-preuves-sinistre</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://dossiertempete.fr/photos-preuves-sinistre" />
+<xhtml:link rel="alternate" hreflang="en-FR" href="https://dossiertempete.fr/en/photos-preuves-sinistre" />
+<lastmod>2026-12-25</lastmod>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://dossiertempete.fr/expertise-contre-expertise</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://dossiertempete.fr/expertise-contre-expertise" />
+<xhtml:link rel="alternate" hreflang="en-FR" href="https://dossiertempete.fr/en/expertise-contre-expertise" />
+<lastmod>2026-12-25</lastmod>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://dossiertempete.fr/en/expertise-contre-expertise</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://dossiertempete.fr/expertise-contre-expertise" />
+<xhtml:link rel="alternate" hreflang="en-FR" href="https://dossiertempete.fr/en/expertise-contre-expertise" />
+<lastmod>2026-12-25</lastmod>
 <priority>0.7</priority>
 </url>
 <url>
