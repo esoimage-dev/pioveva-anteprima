@@ -7,7 +7,7 @@ Checking an address is free, with no sign-up. The report arrives as a PDF by ema
 ## The service
 
 - [Check what happened at your address](https://stormwitness.co.uk/check): Pick an address and a day: in a minute you know whether there was hail, strong wind or torrential rain. Free, no sign-up.
-- [Pricing](https://stormwitness.co.uk/pricing): Weather Summary £29, Event Report £59 (VAT included); priority delivery +£12
+- [Pricing](https://stormwitness.co.uk/pricing): Weather Summary £29, Event Report £59, Comparison Report £79 (VAT included); priority delivery +£12
 - [The report](https://stormwitness.co.uk/weather-report): How the weather event report is built, page by page: summary, radar, stations, area hit, policy, sources and limits.
 - [Verify a report](https://stormwitness.co.uk/verify): Received a Stormwitness report? Enter the verification code or upload the PDF: see at once whether it’s the original, when it was issued and for which address.
 
