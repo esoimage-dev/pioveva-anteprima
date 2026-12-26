@@ -395,6 +395,20 @@
 <priority>0.7</priority>
 </url>
 <url>
+<loc>https://pioveva.it/guida-certificato-meteo</loc>
+<xhtml:link rel="alternate" hreflang="it-IT" href="https://pioveva.it/guida-certificato-meteo" />
+<xhtml:link rel="alternate" hreflang="en-IT" href="https://pioveva.it/en/guida-certificato-meteo" />
+<lastmod>2026-12-26</lastmod>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://pioveva.it/en/guida-certificato-meteo</loc>
+<xhtml:link rel="alternate" hreflang="it-IT" href="https://pioveva.it/guida-certificato-meteo" />
+<xhtml:link rel="alternate" hreflang="en-IT" href="https://pioveva.it/en/guida-certificato-meteo" />
+<lastmod>2026-12-26</lastmod>
+<priority>0.7</priority>
+</url>
+<url>
 <loc>https://pioveva.it/guida-franchigia-scoperto</loc>
 <xhtml:link rel="alternate" hreflang="it-IT" href="https://pioveva.it/guida-franchigia-scoperto" />
 <xhtml:link rel="alternate" hreflang="en-IT" href="https://pioveva.it/en/guida-franchigia-scoperto" />

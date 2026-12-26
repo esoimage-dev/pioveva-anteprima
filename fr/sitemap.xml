@@ -477,6 +477,20 @@
 <priority>0.7</priority>
 </url>
 <url>
+<loc>https://dossiertempete.fr/certificat-intemperie</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://dossiertempete.fr/certificat-intemperie" />
+<xhtml:link rel="alternate" hreflang="en-FR" href="https://dossiertempete.fr/en/certificat-intemperie" />
+<lastmod>2026-12-26</lastmod>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://dossiertempete.fr/en/certificat-intemperie</loc>
+<xhtml:link rel="alternate" hreflang="fr-FR" href="https://dossiertempete.fr/certificat-intemperie" />
+<xhtml:link rel="alternate" hreflang="en-FR" href="https://dossiertempete.fr/en/certificat-intemperie" />
+<lastmod>2026-12-26</lastmod>
+<priority>0.7</priority>
+</url>
+<url>
 <loc>https://dossiertempete.fr/mentions-legales</loc>
 <lastmod>2026-12-25</lastmod>
 <priority>0.2</priority>
