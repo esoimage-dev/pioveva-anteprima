@@ -7,9 +7,9 @@ La vérification d’une adresse est gratuite et sans inscription. Le dossier ar
 ## Le service
 
 - [Vérifiez ce qui s’est passé à votre adresse](https://dossiertempete.fr/verification-gratuite): Choisissez l’adresse et le jour : en une minute, vous savez s’il y a eu de la grêle, un vent fort ou une pluie intense. Gratuit, sans inscription.
-- [Tarifs](https://dossiertempete.fr/tarifs): Synthèse météo 29 €, Dossier météo 59 €, Analyse du point contesté 89 € (TVA comprise); livraison urgente +12 €
+- [Tarifs](https://dossiertempete.fr/tarifs): Synthèse météo 29 €, Dossier météo 59 €, Analyse du point contesté 89 € (TVA comprise); livraison prioritaire +12 €
 - [Le dossier](https://dossiertempete.fr/dossier-meteo): Comment est construit le dossier météo, page par page : synthèse, radar, stations, zone touchée, contrat, sources et limites.
-- [Vérifier un dossier](https://dossiertempete.fr/authentifier): Vous avez reçu un Dossier Tempête ? Saisissez le code de vérification ou déposez le PDF : vous voyez tout de suite si c’est l’original, quand il a été émis et pour quelle adresse.
+- [Vérifier un dossier](https://dossiertempete.fr/authentifier): Saisissez le code de vérification ou déposez le PDF : vous voyez tout de suite si le dossier est l’original, sa date et l’adresse concernée.
 
 ## Guides
 
@@ -28,7 +28,7 @@ La vérification d’une adresse est gratuite et sans inscription. Le dossier ar
 - [Foudre et dommages électriques : quelle garantie, quelles preuves](https://dossiertempete.fr/foudre-dommages-electriques): Une box muette, une chaudière en panne, une cheminée fendue : la date et la distance des impacts comptent beaucoup.
 - [Arbre tombé pendant une tempête : qui paie ?](https://dossiertempete.fr/arbre-tombe-tempete): Votre arbre, celui du voisin, une clôture écrasée : tout dépend de ce qui est tombé, de l’état de l’arbre et de la force du vent.
 - [Déclarer un sinistre météo : 5 jours, 30 jours, 2 ans](https://dossiertempete.fr/delai-declaration-sinistre): Trois délais à connaître après une tempête, de la grêle ou une inondation, et ce qui se passe si vous êtes en retard.
-- [Photos après un sinistre : quoi photographier, et comment](https://dossiertempete.fr/photos-preuves-sinistre): Dix minutes avec votre téléphone, avant de déplacer quoi que ce soit, peuvent répondre à des questions qui arrivent des semaines plus tard.
+- [Photos après un sinistre : que photographier, et comment](https://dossiertempete.fr/photos-preuves-sinistre): Dix minutes avec votre téléphone, avant de déplacer quoi que ce soit, peuvent répondre à des questions qui arrivent des semaines plus tard.
 - [Expertise de l’assureur et contre-expertise : comment ça se passe](https://dossiertempete.fr/expertise-contre-expertise): Qui choisit l’expert, qui le paie, ce que vous pouvez préparer, et ce qui se passe si vous n’êtes pas d’accord.
 - [Certificat d’intempérie : qui le délivre, prix et délai](https://dossiertempete.fr/certificat-intemperie): Votre assureur demande une preuve de la tempête ou de la grêle ? Voici à qui la demander, combien elle coûte et ce qui a changé en 2026.
 

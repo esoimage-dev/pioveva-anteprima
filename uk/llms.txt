@@ -9,7 +9,7 @@ Checking an address is free, with no sign-up. The report arrives as a PDF by ema
 - [Check what happened at your address](https://stormwitness.co.uk/check): Pick an address and a day: in a minute you know whether there was hail, strong wind or torrential rain. Free, no sign-up.
 - [Pricing](https://stormwitness.co.uk/pricing): Weather Summary £29, Event Report £59, Comparison Report £79 (VAT included); priority delivery +£12
 - [The report](https://stormwitness.co.uk/weather-report): How the weather event report is built, page by page: summary, radar, stations, area hit, policy, sources and limits.
-- [Verify a report](https://stormwitness.co.uk/verify): Received a Stormwitness report? Enter the verification code or upload the PDF: see at once whether it’s the original, when it was issued and for which address.
+- [Verify a report](https://stormwitness.co.uk/verify): Enter the verification code or upload the PDF: see at once whether the report is the original, when it was issued and for which address.
 
 ## Guides
 
@@ -18,8 +18,8 @@ Checking an address is free, with no sign-up. The report arrives as a PDF by ema
 - [Storm Claudia, November 2025: rainfall by county](https://stormwitness.co.uk/storm-claudia): On 14 and 15 November 2025, Storm Claudia brought flooding to the Welsh borders and heavy rain to the Midlands. How much rain fell near you, and what it means for a claim.
 - [Storm damage claims: how the weather is assessed](https://stormwitness.co.uk/storm-damage-claims): Most home policies cover storm damage, but “storm” has a meaning. Here is how insurers and the Financial Ombudsman Service look at the weather on the day.
 - [Storm claim refused for wear and tear](https://stormwitness.co.uk/storm-claim-wear-and-tear): “Wear and tear” and “gradual deterioration” are the most common reasons a storm claim is turned down. Here is how the Financial Ombudsman Service looks at them.
-- [Storm Darragh, December 2024: strongest gusts by area](https://stormwitness.co.uk/storm-darragh): On 6 and 7 December 2024, Darragh brought red-warning winds to Wales and the Bristol Channel, with a gust of 96 mph. The strongest readings, and what they mean for a claim.
-- [Storm Éowyn, January 2025: strongest gusts by area](https://stormwitness.co.uk/storm-eowyn): On 24 January 2025, Éowyn brought red-warning winds to Northern Ireland and Scotland, with a gust of 100 mph. The strongest readings, and what they mean for a claim.
+- [Storm Darragh, December 2024: strongest gusts by area](https://stormwitness.co.uk/storm-darragh): On 6 and 7 December 2024, Darragh brought red-warning winds to Wales and the Bristol Channel, with a gust of 96 mph. The strongest readings, and what they mean for a claim.
+- [Storm Éowyn, January 2025: strongest gusts by area](https://stormwitness.co.uk/storm-eowyn): On 24 January 2025, Éowyn brought red-warning winds to Northern Ireland and Scotland, with a gust of 100 mph. The strongest readings, and what they mean for a claim.
 - [Complaining to your insurer and the Financial Ombudsman](https://stormwitness.co.uk/financial-ombudsman-complaints): If your claim is declined or you disagree with the settlement, there is a free route: a complaint to your insurer, then the Financial Ombudsman Service.
 - [Hail damage to your car: cover, excess and evidence](https://stormwitness.co.uk/hail-damage-car-insurance): Dents on the bonnet or a cracked windscreen after a hailstorm. Here is what car insurance usually covers, and how to show where and when it happened.
 - [Flood damage claims: the first days and the evidence](https://stormwitness.co.uk/flood-damage-claims): From the first photo of the water line to drying out: what to do after a flood, what to ask your insurer, and which records show how high the water came.
